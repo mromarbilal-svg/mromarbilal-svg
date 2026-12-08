@@ -23,7 +23,3 @@
 
 ## Connect
 - LinkedIn: www.linkedin.com/in/omarbilal1
-- Email: mromarbilal@gmail.com
-
-<!-- Optional: GitHub stats card -->
-![Omar's GitHub stats](https://github-readme-stats.vercel.app/api?username=mromarbilal-svg&show_icons=true&theme=dark)

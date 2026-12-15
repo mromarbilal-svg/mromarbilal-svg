@@ -18,8 +18,8 @@
 ## Featured projects
 | Project | What it is |
 |---|---|
-| [bookkeep](https://github.com/mromarbilal-svg/bookkeep) | Bookkeeping project  |
-| 
+| [bookkeep](https://github.com/mromarbilal-svg/bookkeep) | Android bookkeeping app I use daily, built with React Native, TypeScript and Supabase |
+| [westcoast-education](https://github.com/mromarbilal-svg/westcoast-education) | Course booking website for a fictional school, built with vanilla JavaScript, HTML and CSS |
 
 ## Connect
 - LinkedIn: www.linkedin.com/in/omarbilal1

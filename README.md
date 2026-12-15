@@ -18,8 +18,8 @@
 ## Featured projects
 | Project | What it is |
 |---|---|
-| [bookkeep](https://github.com/mromarbilal-svg/bookkeep) | Bookkeeping project (add a one-line description) |
-| [Intro-JS](https://github.com/mromarbilal-svg/Intro-JS) | JavaScript fundamentals practice |
+| [bookkeep](https://github.com/mromarbilal-svg/bookkeep) | Bookkeeping project  |
+| 
 
 ## Connect
 - LinkedIn: www.linkedin.com/in/omarbilal1
